@@ -1,0 +1,13 @@
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+opencv-python
+mss
+pygetwindow
+dxcam
+pyvirtualcam
+imageio[ffmpeg]
+tqdm
+scikit-image
